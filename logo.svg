@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 516 128" width="516" height="128">
+  <title>TabSola</title>
+  <defs>
+    <clipPath id="tile">
+      <rect x="4" y="4" width="120" height="120" rx="32"/>
+    </clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f45659"/>
+      <stop offset=".48" stop-color="#ffae3e"/>
+      <stop offset="1" stop-color="#ffe690"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset=".5" stop-color="#ffe872" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#ffb339" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2=".35">
+      <stop stop-color="#8452ba"/>
+      <stop offset="1" stop-color="#ed7890"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#765aca"/>
+      <stop offset="1" stop-color="#413689"/>
+    </linearGradient>
+    <linearGradient id="valley" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#3d4aaa"/>
+      <stop offset="1" stop-color="#141449"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#fffae1"/>
+      <stop offset=".45" stop-color="#8cfff6"/>
+      <stop offset="1" stop-color="#17bbf6"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#tile)">
+    <path fill="url(#sky)" d="M4 4H124V82H4Z"/>
+    <circle cx="65" cy="47" r="46" fill="url(#halo)"/>
+    <circle cx="65" cy="47" r="26" fill="#fffce9"/>
+    <path fill="url(#left)" d="M4 48Q16 34 29 42L71 69H4Z"/>
+    <path fill="url(#right)" d="M49 72L106 37Q116 31 124 34V84H49Z"/>
+    <path fill="url(#valley)" d="M4 54C25 49 42 67 65 66C91 65 104 50 124 50V124H4Z"/>
+    <path fill="url(#water)" d="M63 63.5C50 69 28 75 58 80L80 83C120 89 99 110 64 124H23C60 106 108 95 68 91L48 88C7 81 36 68 63 63.5Z"/>
+  </g>
+  <g fill="#1a2347" fill-rule="evenodd">
+    <path d="M148 30H200V42H181V98H167V42H148Z"/>
+    <path id="a" d="M239 47V98H226V92C222 97 216 99.5 209 99.5C195 99.5 184 88.5 184 72.5S195 45.5 209 45.5C216 45.5 222 48 226 53V47ZM211.8 57.5C203.6 57.5 197.5 63.6 197.5 72.5S203.6 87.5 211.8 87.5S226 81.4 226 72.5S220 57.5 211.8 57.5Z"/>
+    <path d="M248 26H261.5V53Q267.5 45.5 278.5 45.5C292.5 45.5 303 56.5 303 72.5S292.5 99.5 278.5 99.5Q267.5 99.5 261.5 92V98H248ZM275.5 57.5C267.3 57.5 261.3 63.6 261.3 72.5S267.3 87.5 275.5 87.5S289.6 81.4 289.6 72.5S283.7 57.5 275.5 57.5Z"/>
+    <path d="M309 82L321 76C324 84 330 87.7 339 87.7C346.5 87.7 351 84.7 351 79.7C351 74.5 346 72 335 69.5C321 66.4 311 61.2 311 49C311 36.4 321.4 28.5 336.5 28.5C348.1 28.5 358.5 34 363 44L351.6 50.2C348.7 44 343.6 40.4 336 40.4C329.4 40.4 325 43.2 325 48.3C325 53.2 330.5 55 341.8 57.8C356.7 61.5 365 66.3 365 79C365 92.5 353.3 99.5 338 99.5C324.5 99.5 313.5 93.3 309 82Z"/>
+    <path d="M398 45.5a27.5 27 0 1 1 0 54 27.5 27 0 1 1 0-54ZM398 57.5C390 57.5 384 63.6 384 72.5S390 87.5 398 87.5S412 81.4 412 72.5S406 57.5 398 57.5Z"/>
+    <path d="M433 26H446.5V98H433Z"/>
+    <use href="#a" x="270"/>
+  </g>
+</svg>
