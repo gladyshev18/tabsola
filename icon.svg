@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>TabSola</title>
+  <defs>
+    <clipPath id="tile">
+      <rect x="4" y="4" width="120" height="120" rx="32"/>
+    </clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f45659"/>
+      <stop offset=".48" stop-color="#ffae3e"/>
+      <stop offset="1" stop-color="#ffe690"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset=".5" stop-color="#ffe872" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#ffb339" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2=".35">
+      <stop stop-color="#8452ba"/>
+      <stop offset="1" stop-color="#ed7890"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#765aca"/>
+      <stop offset="1" stop-color="#413689"/>
+    </linearGradient>
+    <linearGradient id="valley" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#3d4aaa"/>
+      <stop offset="1" stop-color="#141449"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#fffae1"/>
+      <stop offset=".45" stop-color="#8cfff6"/>
+      <stop offset="1" stop-color="#17bbf6"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#tile)">
+    <path fill="url(#sky)" d="M4 4H124V82H4Z"/>
+    <circle cx="65" cy="47" r="46" fill="url(#halo)"/>
+    <circle cx="65" cy="47" r="26" fill="#fffce9"/>
+    <path fill="url(#left)" d="M4 48Q16 34 29 42L71 69H4Z"/>
+    <path fill="url(#right)" d="M49 72L106 37Q116 31 124 34V84H49Z"/>
+    <path fill="url(#valley)" d="M4 54C25 49 42 67 65 66C91 65 104 50 124 50V124H4Z"/>
+    <path fill="url(#water)" d="M63 63.5C50 69 28 75 58 80L80 83C120 89 99 110 64 124H23C60 106 108 95 68 91L48 88C7 81 36 68 63 63.5Z"/>
+  </g>
+</svg>
