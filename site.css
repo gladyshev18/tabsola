@@ -26,6 +26,15 @@ p, #caption span { color: #4a516d }
 .action span { font-size: 22px; line-height: 1 }
 .action:hover { background: #44307b; color: white }
 small { color: #615974; font-size: 14px }
+.watch { display: inline-flex; align-items: center; gap: 9px; margin-top: 18px; color: #593590; font-size: 15px }
+.watch span { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #fffaf6; font-size: 13px; box-shadow: 0 1px 6px #48286924 }
+.watch:hover span { color: white; background: #593590 }
+#short { width: min(92vw, 440px, calc(53dvh - 32px)); border: 0; border-radius: 16px; padding: 0; background: #151832; color: white }
+#short::backdrop { background: #10112bcc }
+#short form { display: flex; align-items: center; justify-content: space-between; padding-left: 16px; font-size: 14px }
+#short a:hover { color: #ffe6aa }
+#short button { width: 46px; height: 46px; font-size: 26px; color: inherit; background: transparent; border: 0; cursor: pointer; outline-offset: -5px }
+#short iframe { display: block; width: 100%; aspect-ratio: 9 / 16; border: 0 }
 .showcase { min-width: 0 }
 .frame { overflow: hidden; background: #f9f9fe; border: 1px solid #fff; border-radius: 19px; box-shadow: 0 24px 58px -18px #5f34554a,0 2px 8px #4b284514 }
 .bar { padding: 0 14px; gap: 6px; height: 34px; background: #f9f8fd }

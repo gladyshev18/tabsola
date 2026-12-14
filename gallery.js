@@ -15,3 +15,15 @@ for (const choice of choices) {
     document.querySelector('#caption span').textContent = choice.dataset.description
   })
 }
+
+const short = document.querySelector('#short')
+if (short?.showModal) {
+  const player = short.querySelector('iframe')
+  document.querySelector('.watch').addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+    event.preventDefault()
+    short.showModal()
+    player.src = 'https://www.youtube-nocookie.com/embed/YbJeqXil2Ts?autoplay=1&playsinline=1'
+  })
+  short.addEventListener('close', () => player.removeAttribute('src'))
+}
