@@ -41,6 +41,8 @@ small { color: #615974; font-size: 14px }
 .choices a:hover, .choices a:focus-visible { outline: 2px solid #9264c9 }
 #caption { text-align: center; font-size: 14px; min-height: 4.6em; text-wrap: balance }
 #caption b { display: block; font-size: 16px; margin-bottom: 2px }
+.gallery-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; font-size: 15px; color: #663f9f }
+.gallery-links a { text-decoration: underline; text-underline-offset: 4px }
 #support { background: #fffdf9; padding: 70px 0 76px; scroll-margin-top: 12px }
 .help { align-items: start }
 h2 { font-size: clamp(30px,3vw,42px); letter-spacing: -.04em; line-height: 1.12 }
@@ -53,6 +55,8 @@ summary { display: flex; justify-content: space-between; cursor: pointer; paddin
 summary::after { content: '+'; font-size: 24px; line-height: 1; color: #704998 }
 details[open] summary::after { content: '−' }
 details p { margin-top: 0 !important; max-width: 65ch }
+details ol { margin: 0 0 16px; padding-left: 22px; color: #4a516d; max-width: 65ch }
+details li + li { margin-top: 6px }
 footer { font-size: 14px }
 @media (max-width: 890px) {
   .hero,.help { grid-template-columns: minmax(0,1fr); gap: 34px; max-width: 690px }
