@@ -17,7 +17,7 @@ a:hover, summary:hover { color: #6741a1 }
 .eyebrow i { width: 16px; height: 16px; border-radius: 50%; background: linear-gradient(#ff6445,#ffbd48); box-shadow: 0 0 0 4px #ffb34035; margin-left: 4px }
 h1,h2,p { margin: 0 }
 h1 { font-size: clamp(56px,5.9vw,86px); line-height: 1.02; letter-spacing: -.057em; margin: 23px 0; font-weight: 700 }
-em { display: block; font: italic 1.025em/1.09 Georgia,serif; color: #6440a3; letter-spacing: -.05em }
+em { display: block; font: italic .88em/1.09 Georgia,serif; color: #6440a3; letter-spacing: -.05em }
 :lang(ru) h1 { font-size: clamp(46px,4.42vw,65px) }
 :lang(ru) em { font-size: 1.25em }
 p, #caption span { color: #4a516d }
